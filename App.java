@@ -3,4 +3,4 @@ public class App {
         System.out.println("Java Application Running Successfully");
     }
 }
-//Testing automatic building 2
+//Testing automatic building 02
